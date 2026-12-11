@@ -1,0 +1,6 @@
+{
+  "name": "LUX OPTIKA",
+  "description": "Zamonaviy optika va premium ko'zoynaklar do'koni — kompyuter diagnostikasi, individual linzalar va zamonaviy ramkalar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
